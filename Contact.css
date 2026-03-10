@@ -1,0 +1,182 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+*{
+    margin:0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+    outline: none;
+    color:#fff /* This made the'Give your Feedback' turn into white*/
+}
+
+body{
+    color: #fff;
+    display:flex;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;      /* This is what made it go to the center*/
+    background: url(images/art-3561710_1280.jpg) no-repeat center center/cover
+}
+
+nav{     /* This is for the  whole 'Otaku Family' tab area*/
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: #1b1b1b;
+    width: 100%;
+    padding: 15px 0;
+    z-index: 12;
+}
+
+nav .menu{
+    max-width: 1250px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /*This shifts the 'Home.....Discussion' part to the end. Let there be space between*/
+    padding: 0 20px;
+    font-family: "Great Vibes", cursive;
+}
+
+.menu .logo a{  /*This is for specifically 'Otaku Family'*/
+    text-decoration: none;
+    color:#fff;
+    font-size: 35px;
+    font-weight: 600;
+}
+
+.menu ul{   /*This is from everything from 'Home....Feedback'*/
+    display: inline-flex;
+}
+
+.menu ul li{
+    list-style: none;
+    margin-left: 7px;
+}
+
+.menu ul li a{
+    text-decoration: none;
+    color:#fff;
+    font-size: 18px;
+    font-weight: 500;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.menu ul li a:hover{
+    background: #fff;
+    color: #000;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Poppins, sans-serif;
+}
+
+.container {
+    min-height: 100vh;
+    background: #00071d;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: transparent
+}
+
+.container form {              /*This is for the First Name, Last Name, Email spaces for the users*/
+    width: 670px;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    box-shadow: 20px 20px 50px rgb(0, 0, 0, 0.5);
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    flex-wrap: wrap;
+}
+
+.container form h1 {  /*This is for the "Contact Us" part*/
+    color: #fff;
+    font-weight: 500;
+    margin-top: 20px;
+    width: 500px;
+    text-align: center;
+}
+
+.container form input {
+    width: 300px; /* Adjust the width to fit longer inputs */
+    height: 40px;
+    padding-left: 20px; /* Reduce padding to prevent cutting off text */
+    outline: none;
+    border: none;
+    font-size: 15px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #fff;
+    background: transparent; /* Ensure background is transparent */
+}
+
+.container form input[type="text"]::placeholder {
+    color: #ddd;
+}
+
+.container form input[type="text"]{
+    color: #fff;
+}
+
+.container form h4{
+    color:#fff;
+    font-weight: 300;
+    width: 600px;
+    margin-top: 20px;
+}
+
+.container form textarea {
+    background: none;
+    border: none;
+    border-bottom: 2px solid #fff;
+    font-weight: 200;
+    color: #fff;
+    font-size: 15px;
+    outline: none;
+    padding: 10px;
+    min-width: 600px;
+    max-width: 600px;
+    min-height: 80px;
+    max-height: 80px;
+}
+
+textarea::-webkit-scrollbar {
+    width:1cm;
+}
+
+textarea::-webkit-scrollbar-thumb {
+    background-color: rgba(194, 194, 194, 0.713);
+}
+
+.container form #button{
+    border: none;
+    background: #fff;
+    border-radius: 5px;
+    margin-top: 20px;
+    font-weight: 600;
+    font-size: 20px;
+    color: #333;
+    width: 100px;
+    padding:0;
+    margin-right: 500px;
+    margin-bottom: 30px;
+    transition: 0.3s;
+}
+
+.container form #button:hover{
+    opacity: 0.7;
+}
+
+/* For smaller screens */
+@media (max-width: 768px) {
+    .container form input {
+        width: 100%; /* Ensure input expands for smaller screens */
+        padding-left: 10px; /* Adjust padding accordingly */
+    }
+}
